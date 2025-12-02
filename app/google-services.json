@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "752697758668",
+    "project_id": "baldosita-f20f5",
+    "storage_bucket": "baldosita-f20f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752697758668:android:b2647a9c3ff221bc3e4369",
+        "android_client_info": {
+          "package_name": "com.baldosita.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "752697758668-u205q5rpetlco19i6hkud39i77p9s8fq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5XJGXgBi3Ceix-ZLzrk-h-HaPZCCb4SU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "752697758668-u205q5rpetlco19i6hkud39i77p9s8fq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
